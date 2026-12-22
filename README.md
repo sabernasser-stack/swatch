@@ -1,12 +1,12 @@
 # Swatch — colour palette generator
 
-A palette tool: generate five colours, lock the ones you like, copy any hex, and copy the whole palette as CSS custom properties.
+![Swatch at work: generating palettes, keeping a colour harmony, and the CSS variables block updating](docs/preview.gif)
 
-![Preview](docs/preview.png)
+A palette tool: generate five colours, lock the ones you like, copy any hex, and copy the whole palette as CSS custom properties.
 
 **Live demo:** https://sabernasser-stack.github.io/swatch/
 
-**This is a self-built demo**, not client work: everything runs in the browser and no colours are saved anywhere.
+**This is a self-built demo.** Everything runs in the browser and no colours are saved anywhere.
 
 ## What it demonstrates
 
