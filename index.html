@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Swatch — colour palette generator</title>
+<meta name="description" content="Palette generator demo: build a five-colour palette, lock colours, copy hex or CSS variables. Self-built front-end demo by Eng Saber." />
+<meta name="theme-color" content="#0d0b1f" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<div class="demo-bar"><strong>DEMO</strong> Palette tool by <b>Eng Saber</b>. Everything runs in your browser.</div>
+<header class="topbar">
+  <a class="brand" href="#top"><span class="chip" aria-hidden="true"></span>Swatch</a>
+  <div class="actions">
+    <button class="btn" id="generate" type="button">Generate <kbd>space</kbd></button>
+    <button class="btn btn-ghost" id="copy-css" type="button">Copy CSS</button>
+  </div>
+</header>
+<main id="top">
+  <section class="intro">
+    <h1>Five colours, one click.</h1>
+    <p>Press generate until something clicks. Lock the ones you like, then copy the hex codes or the CSS variables.</p>
+  </section>
+  <section class="palette" id="palette" aria-label="Generated palette"></section>
+  <section class="controls">
+    <label class="toggle"><input type="checkbox" id="harmony" checked /> Keep a colour harmony</label>
+    <label class="toggle"><input type="checkbox" id="dark" /> Show on dark</label>
+    <p class="hint" id="hint">Click a hex code to copy it.</p>
+  </section>
+  <section class="export">
+    <h2>CSS variables</h2>
+    <pre id="css-out"></pre>
+    <button class="btn btn-ghost" id="copy-css2" type="button">Copy again</button>
+  </section>
+</main>
+<footer class="site-footer">© <span id="year"></span> Swatch — a self-built demo by Eng Saber.</footer>
+<script src="js/app.js" defer></script>
+</body>
+</html>
